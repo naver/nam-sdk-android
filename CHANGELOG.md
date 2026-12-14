@@ -1,5 +1,49 @@
 # Changelog
 
+## 8.22.0 (2026-12-14)
+
+### Features
+
+* add promotion badge and price tiers to shopping search ads
+* improve accessibility of outstream controls
+
+### Bug Fixes
+
+* fix crash due to play-services-location breaking changes at 21.*
+* **nda:** enlarge the texts of the special 140 native simple ads
+* **nda:** fall back to the single slide media size for unexpected shopping slots types
+* **nda:** follow the sdk properties theme when the provider options set none
+
+### Code Refactoring
+
+* add GfpUnifiedAdView loading banner, native and native simple ads
+* apply response label styles to every slot template
+* **nda:** load band and mid native ads without media and register banner friendly obstructions
+
+### NAM SDKs mapped to this BoM version 8.22.0
+|Artifact name|Version mapped this BoM|
+|---|---|
+|com.naver.gfpsdk:nam-core|8.22.0|
+|com.naver.gfpsdk:nam-adplayer|8.22.0|
+|com.naver.gfpsdk.mediation:nam-nda|8.22.0|
+|com.naver.gfpsdk.mediation:nam-ndavideo|8.22.0|
+|com.naver.gfpsdk.mediation:nam-applovin|13.5.0.1|
+|com.naver.gfpsdk.mediation:nam-aps|11.0.0.1|
+|com.naver.gfpsdk.mediation:nam-bidmachine|3.8.0.0|
+|com.naver.gfpsdk.mediation:nam-chartboost|9.13.0.0|
+|com.naver.gfpsdk.mediation:nam-dfp|24.7.0.1|
+|com.naver.gfpsdk.mediation:nam-dt|8.4.0.3|
+|com.naver.gfpsdk.mediation:nam-fan|6.21.0.1|
+|com.naver.gfpsdk.mediation:nam-inmobi|11.1.0.0|
+|com.naver.gfpsdk.mediation:nam-ironsource|9.1.0.1|
+|com.naver.gfpsdk.mediation:nam-lan|3.1.1.0|
+|com.naver.gfpsdk.mediation:nam-moloco|4.9.0.0|
+|com.naver.gfpsdk.mediation:nam-pangle|7.8.0.7.1|
+|com.naver.gfpsdk.mediation:nam-prebid|3.4.1.0|
+|com.naver.gfpsdk.mediation:nam-teads|6.1.0.3|
+|com.naver.gfpsdk.mediation:nam-unity|4.16.6.0|
+|com.naver.gfpsdk.mediation:nam-vungle|7.7.4.0|
+
 ## 8.21.1 (2026-11-27)
 ### Bug Fixes
 * **nda:** use the text assets for contentDescription
@@ -109,6 +153,41 @@
 |com.naver.gfpsdk:nam-adplayer|8.20.1|
 |com.naver.gfpsdk.mediation:nam-nda|8.20.1|
 |com.naver.gfpsdk.mediation:nam-ndavideo|8.20.1|
+|com.naver.gfpsdk.mediation:nam-unity|4.16.6.0|
+|com.naver.gfpsdk.mediation:nam-vungle|7.6.1.0|
+|com.naver.gfpsdk.mediation:nam-inmobi|11.1.0.0|
+|com.naver.gfpsdk.mediation:nam-dt|8.4.0.2|
+|com.naver.gfpsdk.mediation:nam-applovin|13.5.0.1|
+|com.naver.gfpsdk.mediation:nam-prebid|3.3.4.0|
+|com.naver.gfpsdk.mediation:nam-pangle|7.8.0.7.0|
+|com.naver.gfpsdk.mediation:nam-moloco|4.9.0.0|
+|com.naver.gfpsdk.mediation:nam-bidmachine|3.5.0.2|
+|com.naver.gfpsdk.mediation:nam-aps|11.0.0.1|
+|com.naver.gfpsdk.mediation:nam-teads|6.1.0.3|
+|com.naver.gfpsdk.mediation:nam-dfp|24.7.0.1|
+|com.naver.gfpsdk.mediation:nam-ironsource|9.1.0.1|
+|com.naver.gfpsdk.mediation:nam-lan|3.1.1.0|
+|com.naver.gfpsdk.mediation:nam-fan|6.21.0.1|
+|com.naver.gfpsdk.mediation:nam-chartboost|9.13.0.0|
+
+## 8.20.0 (2026-10-29)
+### Features
+
+* improve accessibility of native ads
+
+### Bug Fixes
+
+* **adplayer:** follow the screen orientation in the in-stream ad overlay
+* **core:** announce single image native simple ad as a button for screen readers
+* **nda:** prevent native ad from stealing Talkback focus on render
+
+### NAM SDKs mapped to this BoM version 8.20.0
+|Artifact name|Version mapped this BoM|
+|---|---|
+|com.naver.gfpsdk:nam-core|8.20.0|
+|com.naver.gfpsdk:nam-adplayer|8.20.0|
+|com.naver.gfpsdk.mediation:nam-nda|8.20.0|
+|com.naver.gfpsdk.mediation:nam-ndavideo|8.20.0|
 |com.naver.gfpsdk.mediation:nam-unity|4.16.6.0|
 |com.naver.gfpsdk.mediation:nam-vungle|7.6.1.0|
 |com.naver.gfpsdk.mediation:nam-inmobi|11.1.0.0|
