@@ -157,6 +157,7 @@ $dokka.location:com.naver.gfpsdk.mediation/GfpAdAdapter/adCallId/#/PointingToDec
 $dokka.location:com.naver.gfpsdk.mediation/GfpAdAdapter/destroy/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-ad-adapter/destroy.html
 $dokka.location:com.naver.gfpsdk.mediation/GfpAdAdapter/getAdContextInfo/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-ad-adapter/get-ad-context-info.html
 $dokka.location:com.naver.gfpsdk.mediation/GfpAdAdapter/getAdProviderName/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-ad-adapter/get-ad-provider-name.html
+$dokka.location:com.naver.gfpsdk.mediation/GfpAdAdapter/getSizeType/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-ad-adapter/get-size-type.html
 $dokka.location:com.naver.gfpsdk.mediation/GfpBannerAdAdapter///PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-banner-ad-adapter/index.html
 $dokka.location:com.naver.gfpsdk.mediation/GfpBannerAdAdapter/destroy/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-banner-ad-adapter/destroy.html
 $dokka.location:com.naver.gfpsdk.mediation/GfpBannerAdAdapter/requestAd/#com.naver.gfpsdk.internal.mediation.BannerAdMutableParam#com.naver.gfpsdk.mediation.BannerAdapterListener/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-gfp-banner-ad-adapter/request-ad.html
@@ -362,7 +363,7 @@ $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateAdView///PointingToDecl
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateAdView/bind/#com.naver.gfpsdk.GfpNativeAdView#com.naver.gfpsdk.mediation.NativeAssetProvider#com.naver.gfpsdk.mediation.NativeTemplateAdView.RenderingOptions/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-ad-view/bind.html
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateAdView/onUserShowInterestChanged/#kotlin.Boolean#com.naver.gfpsdk.mediation.NativeAssetProvider#com.naver.gfpsdk.mediation.NativeTemplateAdView.RenderingOptions/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-ad-view/on-user-show-interest-changed.html
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi.Companion///PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/-companion/index.html
-$dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi.Companion/getBuiltinNativeTemplateAdViewFactory/#kotlin.String?#[Error type: Unresolved type for GfpNativeAdOptions]/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/-companion/get-builtin-native-template-ad-view-factory.html
+$dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi.Companion/getBuiltinNativeTemplateAdViewFactory/#kotlin.String?#[Error type: Unresolved type for GfpNativeAdOptions]#com.naver.gfpsdk.GfpNativeTemplateSlotType/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/-companion/get-builtin-native-template-ad-view-factory.html
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi///PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/index.html
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi/NativeTemplateApi/#com.naver.gfpsdk.GfpNativeSimpleAdOptions#com.naver.gfpsdk.mediation.NativeNormalApi/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/-native-template-api.html
 $dokka.location:com.naver.gfpsdk.mediation/NativeTemplateApi/getAdStyleOption/#/PointingToDeclaration/library-core/com.naver.gfpsdk.mediation/-native-template-api/get-ad-style-option.html
@@ -907,9 +908,11 @@ $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/Builder/#/PointingTo
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/build/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/-builder/build.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/setActivateObservingOnBackground/#boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/-builder/set-activate-observing-on-background.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/setBannerViewLayoutType/#com.naver.gfpsdk.BannerViewLayoutType/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/-builder/set-banner-view-layout-type.html
+$dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/setFriendlyObstructionViews/#java.util.Collection<android.view.View>/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/-builder/set-friendly-obstruction-views.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions.Builder/setHostParam/#com.naver.gfpsdk.HostParam/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/-builder/set-host-param.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/index.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions/bannerViewLayoutType/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/banner-view-layout-type.html
+$dokka.location:com.naver.gfpsdk/GfpBannerAdOptions/getFriendlyObstructionViews/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/get-friendly-obstruction-views.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions/hostParam/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/host-param.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdOptions/isActivateObservingOnBackground/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-options/is-activate-observing-on-background.html
 $dokka.location:com.naver.gfpsdk/GfpBannerAdSize///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-banner-ad-size/index.html
@@ -1165,6 +1168,7 @@ $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/Builder/#/PointingTo
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/build/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/build.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setActivateObservingOnBackground/#kotlin.Boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-activate-observing-on-background.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setAdChoicesPlacement/#kotlin.Int/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-ad-choices-placement.html
+$dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setAllowsMissingMediaForSizeFamily/#kotlin.Boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-allows-missing-media-for-size-family.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setEnableImageAssetsPreload/#kotlin.Boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-enable-image-assets-preload.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setEnableMediaBackgroundBlur/#kotlin.Boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-enable-media-background-blur.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Builder/setHasMediaView/#kotlin.Boolean/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-builder/set-has-media-view.html
@@ -1181,6 +1185,7 @@ $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions.Companion/ADCHOICES_TOP_RIGH
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/index.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/GfpNativeAdOptions/#com.naver.gfpsdk.GfpTheme?#kotlin.Int#android.graphics.Rect#kotlin.Boolean#kotlin.Boolean#kotlin.Boolean#kotlin.Boolean#kotlin.Boolean#kotlin.Boolean#com.naver.gfpsdk.MediaViewLazyLoadingOptions?#com.naver.gfpsdk.MediaViewLazyLoadingListener?#com.naver.gfpsdk.MediaViewLazyLoadingOptions#com.naver.gfpsdk.internal.GfpNativeVideoOptions/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/-gfp-native-ad-options.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/adChoicesPlacement/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/ad-choices-placement.html
+$dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/allowsMissingMediaForSizeFamily/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/allows-missing-media-for-size-family.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/buildUpon/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/build-upon.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/hasMediaView/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/has-media-view.html
 $dokka.location:com.naver.gfpsdk/GfpNativeAdOptions/isActivateObservingOnBackground/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-ad-options/is-activate-observing-on-background.html
@@ -1348,13 +1353,21 @@ $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Builder/Builder/#/Poin
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Builder/addNativeTemplateAdViewFactory/#kotlin.String#com.naver.gfpsdk.mediation.NativeTemplateAdView.Factory/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-builder/add-native-template-ad-view-factory.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Builder/build/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-builder/build.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Builder/setNativeAdOptions/#[Error type: Unresolved type for GfpNativeAdOptions]/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-builder/set-native-ad-options.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Builder/setSlotType/#com.naver.gfpsdk.GfpNativeTemplateSlotType/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-builder/set-slot-type.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Companion///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-companion/index.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions.Companion/DEFAULT_VISUAL_KEY/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-companion/-d-e-f-a-u-l-t_-v-i-s-u-a-l_-k-e-y.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/index.html
-$dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/GfpNativeTemplateOptions/#[Error type: Unresolved type for GfpNativeAdOptions]#kotlin.collections.Map[kotlin.String,com.naver.gfpsdk.mediation.NativeTemplateAdView.Factory]/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-gfp-native-template-options.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/GfpNativeTemplateOptions/#[Error type: Unresolved type for GfpNativeAdOptions]#kotlin.collections.Map[kotlin.String,com.naver.gfpsdk.mediation.NativeTemplateAdView.Factory]#com.naver.gfpsdk.GfpNativeTemplateSlotType/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/-gfp-native-template-options.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/buildUpon/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/build-upon.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/nativeAdOptions/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/native-ad-options.html
 $dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/nativeTemplateAdViewFactories/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/native-template-ad-view-factories.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateOptions/slotType/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-options/slot-type.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType.FULL_SCREEN///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/-f-u-l-l_-s-c-r-e-e-n/index.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType.INLINE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/-i-n-l-i-n-e/index.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/index.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType/entries/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/entries.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType/valueOf/#kotlin.String/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/value-of.html
+$dokka.location:com.naver.gfpsdk/GfpNativeTemplateSlotType/values/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-native-template-slot-type/values.html
 $dokka.location:com.naver.gfpsdk/GfpNonLinearAdView.ContainerType.INNER///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-non-linear-ad-view/-container-type/-i-n-n-e-r/index.html
 $dokka.location:com.naver.gfpsdk/GfpNonLinearAdView.ContainerType.OUTER///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-non-linear-ad-view/-container-type/-o-u-t-e-r/index.html
 $dokka.location:com.naver.gfpsdk/GfpNonLinearAdView.ContainerType///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-non-linear-ad-view/-container-type/index.html
@@ -1469,6 +1482,34 @@ $dokka.location:com.naver.gfpsdk/GfpTheme.Companion/parse/#kotlin.String?/Pointi
 $dokka.location:com.naver.gfpsdk/GfpTheme///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-theme/index.html
 $dokka.location:com.naver.gfpsdk/GfpTheme/getResolvedTheme/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-theme/get-resolved-theme.html
 $dokka.location:com.naver.gfpsdk/GfpTheme/key/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-theme/key.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/GfpUnifiedAdListener/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/-gfp-unified-ad-listener.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdClicked/#com.naver.gfpsdk.GfpUnifiedAdView/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-clicked.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdImpression/#com.naver.gfpsdk.GfpUnifiedAdView/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-impression.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdLoaded/#com.naver.gfpsdk.GfpUnifiedAdView/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-loaded.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdMuted/#com.naver.gfpsdk.GfpUnifiedAdView/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-muted.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdRendered/#com.naver.gfpsdk.GfpUnifiedAdView/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-rendered.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onAdSizeChanged/#com.naver.gfpsdk.GfpUnifiedAdView#com.naver.gfpsdk.GfpBannerAdSize/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-ad-size-changed.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdListener/onError/#com.naver.gfpsdk.GfpUnifiedAdView#com.naver.gfpsdk.GfpError#com.naver.gfpsdk.GfpResponseInfo?/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-listener/on-error.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType.BANNER///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-unified-ad-type/-b-a-n-n-e-r/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType.NATIVE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-unified-ad-type/-n-a-t-i-v-e/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType.NATIVE_SIMPLE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-unified-ad-type/-n-a-t-i-v-e_-s-i-m-p-l-e/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType.NONE///PointingToDeclaration/{"org.jetbrains.dokka.links.EnumEntryDRIExtra":{"key":"org.jetbrains.dokka.links.EnumEntryDRIExtra"}}library-core/com.naver.gfpsdk/-gfp-unified-ad-type/-n-o-n-e/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-type/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType/entries/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-type/entries.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType/valueOf/#kotlin.String/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-type/value-of.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdType/values/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-type/values.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView.Companion///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/-companion/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/index.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/GfpUnifiedAdView/#android.content.Context#android.util.AttributeSet?#kotlin.Int/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/-gfp-unified-ad-view.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/adListener/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/ad-listener.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/adParam/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/ad-param.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/adType/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/ad-type.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/destroy/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/destroy.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/loadAd/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/load-ad.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/registerFriendlyObstructionView/#android.view.View/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/register-friendly-obstruction-view.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/responseInfo/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/response-info.html
+$dokka.location:com.naver.gfpsdk/GfpUnifiedAdView/theme/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-unified-ad-view/theme.html
 $dokka.location:com.naver.gfpsdk/GfpVideoAd///PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-video-ad/index.html
 $dokka.location:com.naver.gfpsdk/GfpVideoAd/clickVideoAd/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-video-ad/click-video-ad.html
 $dokka.location:com.naver.gfpsdk/GfpVideoAd/forceSkip/#/PointingToDeclaration/library-core/com.naver.gfpsdk/-gfp-video-ad/force-skip.html
