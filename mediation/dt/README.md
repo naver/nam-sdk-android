@@ -20,6 +20,14 @@ dependencies {
 ```
 
 # Changelog
+## 8.4.0.4 (2026-12-15)
+### Bug Fixes
+* convert the layout params the DT SDK sets on the native media view
+
+### Built and tested with
+- NAM SDK version 8.11.1
+- DT SDK version 8.4.0
+
 ## 8.4.0.3 (2026-11-26)
 ### Features
 * support native ads
